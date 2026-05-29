@@ -1,0 +1,37 @@
+[
+  {
+    "id": "the-two-orders",
+    "title": "The Two Orders",
+    "scenario": "In a world that has conquered death, only scythes are permitted to end a life, gleaning people to keep the population in check. The old guard treats each gleaning as a sacred, sorrowful duty: they come to know their subjects, choose the gentlest possible means, and carry the grief of every life they take. A rising new order calls this sentimental weakness. They glean boldly and in great numbers, embracing death rather than mourning it, staging mass gleanings and casting themselves as humanity's deliverance, the salvation that frees people from an endless life.",
+    "prompt": "Is the new order right that taking life should be embraced and done at scale, rather than mourned one death at a time?",
+    "guidance": "The heart of Scythe's conflict between Faraday/Curie and Goddard. Weigh a deontological and virtue-ethics reverence for the individual and the moral weight of killing against a consequentialist case that efficient, fearless gleaning serves the whole better. Consider what a person becomes when killing brings pride or pleasure rather than grief, and whether ritualizing death is wisdom or just a kinder mask over the same act."
+  },
+  {
+    "id": "price-of-immortality",
+    "title": "The Price of Forever",
+    "scenario": "Humanity has defeated death entirely. No one ages unwillingly, disease is gone, and even the accidentally dead are revived within days. The only catch is arithmetic: a world without death will eventually drown in its own numbers. So society created scythes, who must permanently kill a quota of living people to make room for new life. Immortality, it turns out, can only exist if some are still chosen to die.",
+    "prompt": "Is it right to conquer death at all, if the cost is that people must be selected to die so others can live forever?",
+    "guidance": "Explores whether mortality gives life meaning, urgency, and value, or whether suffering and death are simply evils worth abolishing. Contrast the utilitarian appeal of ending disease and aging with the dignity questions raised by arbitrary selection, and ask whether a life without an ending is a gift or a slow erosion of what makes living matter."
+  },
+  {
+    "id": "gleaning-the-innocent",
+    "title": "Gleaning the Innocent",
+    "scenario": "A scythe is bound by law to glean a quota that mirrors the mortality rates of the old age, before death was cured. To do this without bias, the scythe must seek out ordinary, blameless people, those who have done nothing wrong, and end their lives, often choosing victims and methods to echo how people once died. The scythe takes no pleasure in it and bears no malice; it is simply the duty that keeps the world in balance.",
+    "prompt": "Is it right to kill innocent people who have done nothing wrong, purely to keep the population stable?",
+    "guidance": "A trolley-style tension between killing and letting die. Examine the consequentialist justification (a stable, livable world for billions) against the deontological prohibition on using an innocent person as a means. Consider whether impartial, unbiased selection makes the act more just or simply more chilling, and what is lost when killing becomes administrative rather than personal."
+  },
+  {
+    "id": "scythes-ring",
+    "title": "The Scythe's Ring",
+    "scenario": "Anyone who kisses a scythe's ring is granted immunity from gleaning for a full year. Scythes may bestow this immunity freely, on whomever they choose: a grateful family, a powerful ally, a beloved friend, or simply someone they pity. Those close to a scythe can live shielded from death indefinitely, while strangers remain exposed. The scythe answers to no one for how immunity is given.",
+    "prompt": "Is it right that a scythe can grant some people protection from death while leaving everyone else vulnerable?",
+    "guidance": "Centers on justice, fairness, and the corrupting potential of discretionary power over life and death. Weigh the human value of mercy, gratitude, and personal connection against the ideal that everyone should stand equal before death. Consider how favoritism breeds patronage and fear, and whether unaccountable compassion is still a virtue when it is distributed unequally."
+  },
+  {
+    "id": "weight-of-the-blade",
+    "title": "The Weight of the Blade",
+    "scenario": "A young scythe is taught that to glean well, you must feel the full weight of every life you take, to mourn, to lose sleep, to let the sorrow shape you so that killing never becomes easy. But another mentor argues this is self-indulgent: a scythe who is consumed by grief cannot do the job clearly, and the people gleaned do not benefit from the killer's suffering. Better, they say, to act with calm detachment and a steady hand.",
+    "prompt": "Is it right for someone whose duty is to take lives to remain emotionally detached, rather than carrying the grief of each death?",
+    "guidance": "A virtue-ethics question about character and the moral cost of necessary acts. Contrast the view that feeling the weight keeps a killer humane and resistant to cruelty with the view that demanded suffering is performative and that competence, not anguish, best serves the gleaned. Ask whether detachment protects integrity or slowly erodes it into the very callousness the old scythes feared."
+  }
+]
